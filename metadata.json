@@ -1,0 +1,6 @@
+{
+  "name": "Astra Travel Engine",
+  "description": "An AI-powered dynamic travel planning engine with real-time optimization, accessibility-first design, and interactive map integration.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["AI Trip Planning", "Real-time Itinerary", "Accessibility Mode"]
+}
